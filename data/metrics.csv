@@ -1,0 +1,6 @@
+metric,numerator,denominator,reported_value,interpretation
+Artifact identification,5,5,100%,all five preselected artifact groups reported found; not detector accuracy
+Published agreement,5,5,5/5,both published analyses discuss the selected groups; no independent runtime validation
+Code evidence coverage,,,N/A,locally documented call sites and arguments are unavailable
+IOC traceability,,,N/A,candidate indicators lack documented local use sites
+Candidate suitability,1,2,1/2 provisional,DLL name retained as host-search lead; loopback IP rejected for external blocking

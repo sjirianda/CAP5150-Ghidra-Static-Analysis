@@ -1,0 +1,6 @@
+id,sample,artifact,category,initial_ghidra_verified,level,function_address,argument_evidence,code_supported,published_support,defensive_use
+A1,Lab01-01.exe,FindFirstFileA; CopyFileA,file search and copy,yes (reported in Milestone 2),A: artifact observed,,,not assessed,Jayathissa 2017; iosonogio 2017,Inspect potential file-copy paths; do not assert an actual copy
+A2,Lab01-01.exe,kerne132.dll,possible name masquerading,yes (reported in Milestone 2),A: artifact observed,,,not assessed,Jayathissa 2017; iosonogio 2017,Provisional host filename hunt; confirm context
+A3,Lab01-01.dll,CreateProcessA,process creation,yes (reported in Milestone 2),A: artifact observed,,,not assessed,Jayathissa 2017; iosonogio 2017,Trace command buffer before forming a detection
+A4,Lab01-01.dll,WS2_32; connect,network capability,yes (reported in Milestone 2),A: artifact observed,,,not assessed,Jayathissa 2017; iosonogio 2017,Determine endpoint construction; no traffic established
+A5,Lab01-01.dll,127.26.152.13,embedded address string,yes (reported in Milestone 2),A: artifact observed,,,not assessed,Jayathissa 2017; iosonogio 2017,Loopback; do not deploy external C2 block

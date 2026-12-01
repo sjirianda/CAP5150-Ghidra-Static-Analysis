@@ -1,0 +1,3 @@
+sample,sha256,hash_origin,source,file_size_bytes,ghidra_version
+Lab01-01.exe,58898bd42c5bd3bf9b1389f0eee5b39cd59180e8370eb9ea838a0b327bd6fe47,published reference; not independently recomputed,https://www.iosonogio.org/practical-malware-analysis-lab-1-1,not recorded,not recorded
+Lab01-01.dll,f50e42c8dfaab649bde0398867e930b86c2a599e8db83b8260393082268f2dba,published reference; not independently recomputed,https://www.iosonogio.org/practical-malware-analysis-lab-1-1,not recorded,not recorded

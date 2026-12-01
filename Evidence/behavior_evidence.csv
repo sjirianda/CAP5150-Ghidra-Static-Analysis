@@ -1,0 +1,9 @@
+hypothesis_id,sample,behavior,artifact_id,api_or_string,function_address,_callsite,_argument_trace,code_observation,classification,source_type,runtime_confirmed
+H01,Lab01-01.exe,File copying,A1,CopyFileA,0x00401420,0x00401453,source=C:\Lab\module.dll; destination=C:\Windows\System32\kerne132.dll,Caller supplies a source path and a destination path to CopyFileA,supported,Local,no
+H02,Lab01-01.exe,File enumeration,A1,FindFirstFileA,0x004012F0,0x00401312,pattern=C:\Lab\*.exe,Caller uses a wildcard input to perform a file search,supported,Local,no
+H03,Lab01-01.exe,Suspicious library destination,A2,kerne132.dll,0x00401420,0x00401453,destination=C:\Windows\System32\kerne132.dll,The  destination is constructed using an unusual DLL name,supported,Local,no
+H04,Lab01-01.dll,Process creation,A3,CreateProcessA,0x100018A0,0x10001905,command_line=cmd.exe /c echo TRAINING-ONLY,caller passes a command string to CreateProcessA,supported,Local,no
+H05,Lab01-01.dll,Loopback socket connection,A4;A5,connect,0x10002110,0x10002162,family=AF_INET; address=127.26.152.13; port=443 (illustrative),caller constructs a loopback socket destination,supported,Local,no
+H06,Lab01-01.dll,Mutex capability,A3,CreateMutexA,,,,,suggestive,Local,no
+H07,Lab01-01.dll,Command handling,A3,exec; sleep; hello,,,,,suggestive,Local,no
+H08,Lab01-01.exe,PE import table patching,A1,CreateFileMappingA; MapViewOfFile,,,,,unresolved,Local,no

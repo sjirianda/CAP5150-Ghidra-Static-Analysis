@@ -1,0 +1,8 @@
+indicator_id,value,kind,related_hypothesis,trace_verified_demo,evidence_type,recommended_defensive_use,suitable_external_block,source_type
+I01,kerne132.dll,filename,H03,yes,destination argument,contextual file hunt,no,Local
+I02,C:\Windows\System32\kerne132.dll,file_path,H03,yes,destination argument,file path hunt after independent confirmation,no,Local
+I03,127.26.152.13,ipv4_loopback,H05,yes,socket argument,"interpret as loopback, not external C2",no,Local
+I04,cmd.exe /c echo TRAINING-ONLY,command_line,H04,yes,CreateProcessA argument,process event query,no,Local
+I05,Global\PracticeMutex,mutex_name,H06,no,unlinked string,no operational action,no,Local
+I06,demo.example.invalid,domain,H07,no,,no operational action,no,Local
+I07,C:\Temp\training-stage.bin,file_path,H08,no,,no operational action,no,Local

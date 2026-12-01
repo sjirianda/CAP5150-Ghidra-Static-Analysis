@@ -1,0 +1,4 @@
+name,numerator,denominator,percentage,data_type
+Reference corroboration ,5,8,62.5,Local
+Code evidence coverage ,5,8,62.5,Local
+IOC traceability ,4,7,57.1,Local

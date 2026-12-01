@@ -1,0 +1,9 @@
+hypothesis_id,fictional_review_a,fictional_review_b,corroborated_by_two,source_type
+H01,yes,yes,yes,Local
+H02,yes,yes,yes,Local
+H03,yes,yes,yes,Local
+H04,yes,yes,yes,Local
+H05,yes,yes,yes,Local
+H06,yes,no,no,Local
+H07,no,yes,no,Local
+H08,no,no,no,Local
